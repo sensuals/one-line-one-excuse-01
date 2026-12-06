@@ -18,9 +18,10 @@ import os
 import sys
 
 ENTRY = (
-    "We are delaying our biggest game again because our battle "
-    "lines in every language were recorded by a GPS narrator, "
-    "and every charge now announces a left turn in 300 meters."
+    "With heavy hearts, we must delay our biggest game again "
+    "because our lead developer gave birth in the recording "
+    "booth, and officials have closed the studio as an "
+    "unlicensed maternity ward until Monday."
 )
 
 MAX_CHARS = 200
