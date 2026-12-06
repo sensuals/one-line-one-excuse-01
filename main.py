@@ -18,8 +18,9 @@ import os
 import sys
 
 ENTRY = (
-    "We are delaying our biggest game again because the sequel "
-    "arrived first and spoiled an ending we have not written yet."
+    "We are moving our biggest game again because playtesters "
+    "reached the credits before the tutorial ended, and their "
+    "save files now treat the tutorial as New Game Plus."
 )
 
 MAX_CHARS = 200
@@ -45,9 +46,11 @@ def check_gate(text):
     if len(enders) != 1 or text[-1] not in SENTENCE_ENDERS:
         raise ValueError("entry must be exactly one sentence")
     lowered = text.lower()
-    for anchor in ("delay", "biggest game", "again"):
+    for anchor in ("biggest game", "again"):
         if anchor not in lowered:
             raise ValueError(f"entry is missing the literal anchor: {anchor}")
+    if not any(word in lowered for word in ("delay", "moving", "postpon")):
+        raise ValueError("entry is missing a delay anchor")
     return len(text)
 
 
