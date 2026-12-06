@@ -18,9 +18,9 @@ import os
 import sys
 
 ENTRY = (
-    "We are moving our biggest game again because playtesters "
-    "reached the credits before the tutorial ended, and their "
-    "save files now treat the tutorial as New Game Plus."
+    "We are delaying our biggest game again because our battle "
+    "lines in every language were recorded by a GPS narrator, "
+    "and every charge now announces a left turn in 300 meters."
 )
 
 MAX_CHARS = 200
